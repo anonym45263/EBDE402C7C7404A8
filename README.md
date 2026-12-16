@@ -1,6 +1,6 @@
-# First Tree-like Quantum Data Structure: Quantum B+ Tree
+# On Efficient Algorithms for Quantum Range Queries
 
-This repository contains the code for the submission *"First Tree-like Quantum Data Structure: Quantum B+ Tree"*.
+This repository contains the code for the submission *"On Efficient Algorithms for Quantum Range Queries"*.
 
 ## Requirements
 
